@@ -1,0 +1,4 @@
+# Project exclude paths
+/CapriCodigo-main/catalogo/target/
+/CapriCodigo-main/notification/target/
+/CapriCodigo-main/order/target/
